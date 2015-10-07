@@ -3,21 +3,18 @@
 ## Topics
 
 * Learning apps for small children (< 10 years old)
-* Internet of Things for Pace University
-* Sport apps for Pace athletics
-* Android wear app
+* Apps for public welfare project
 
 ## Calendar
-[Calendar](https://www.google.com/calendar/embed?src=gh2dbfadcktkdbmvmgkpqj29nc%40group.calendar.google.com&ctz=America/New_York)
 
 ## Students' Projects
 
-* [Team1](https://github.com/paceuniversity/cs3892015team1/wiki)
-* [Team2](https://github.com/paceuniversity/cs3892015team2/wiki)
-* [Team3](https://github.com/paceuniversity/cs3892015team3/wiki)
-* [Team4](https://github.com/paceuniversity/cs3892015team4/wiki)
-* [Team5](https://github.com/paceuniversity/cs3892015team5/wiki)
-* [Team6](https://github.com/paceuniversity/cs3892015team6/wiki)
+* [Team1]
+* [Team2]
+* [Team3]
+* [Team4]
+* [Team5]
+* [Team6]
 
 ## Documents
 
