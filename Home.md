@@ -1,6 +1,5 @@
-# **Welcome to the wiki of the project for CS 389 Spring 2015!!!**
+# **Welcome to the wiki of the project for SE Design 2015 One!!!**
 
-![banner 2015](http://mobilesenegal.org/gsd2014/banner2015.jpg)
 
 ## Topics
 
