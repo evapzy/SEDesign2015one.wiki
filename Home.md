@@ -1,6 +1,5 @@
 # **Welcome to the wiki of the project for SE Design 2015 One!!!**
 
-
 ## Topics
 
 * Learning apps for small children (< 10 years old)
