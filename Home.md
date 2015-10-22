@@ -10,7 +10,7 @@
 ## Students' Projects
 
 * [Team1] [LPers](https://github.com/AngelZyj/CourseDesign/wiki/Music-box)
-* [Team2] [2356]（https://github.com/2356/jump-chicken/wiki/Wiki-Template）
+* [Team2] [2356](https://github.com/2356/jump-chicken/wiki/Wiki-Template)
 * [Team3]
 * [Team4]
 * [Team5]
