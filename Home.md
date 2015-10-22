@@ -19,7 +19,7 @@
 * [Team8] [心语](https://github.com/lemonlemon111/Xin01/wiki)
 * [Team9] [程序猿联盟](https://github.com/TwoOTwo/Road/wiki)
 * [Team10] [有你](https://github.com/zxluan/youni/wiki)
-* [Team11] [花样食谱]
+* [Team11] [花样食谱](https://github.com/julysdm/huayangshipu/wiki)
 * [Team12]
 * [Team13]
 * [Team14]
