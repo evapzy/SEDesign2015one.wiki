@@ -15,7 +15,7 @@
 * [Team4] [马克图伯](https://github.com/SixOneNine/poki/wiki)
 * [Team5] [棱不棱](https://github.com/can-you/Can-You/wiki)
 * [Team6] [网上医生](https://github.com/InternetDoctor/wsys)
-* [Team7]
+* [Team7] [Doremi](https://github.com/xuanni1024/doremi/wiki)
 * [Team8]
 * [Team9]
 * [Team10]
