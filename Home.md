@@ -9,7 +9,7 @@
 
 ## Students' Projects
 
-* [Team1] [LPers](https://github.com/AngelZyj/CourseDesign.wiki.git)
+* [Team1] [LPers](https://github.com/AngelZyj/CourseDesign/wiki/Music-box)
 * [Team2]
 * [Team3]
 * [Team4]
