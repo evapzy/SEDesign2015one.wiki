@@ -13,7 +13,7 @@
 * [Team2] [2356](https://github.com/2356/jump-chicken/wiki/Wiki-Template)
 * [Team3] [Home-Station](https://github.com/Rongqiao-Jiang/Home-Station/wiki)
 * [Team4] [马克图伯](https://github.com/SixOneNine/poki/wiki)
-* [Team5] [棱不棱]
+* [Team5] [棱不棱](https://github.com/can-you/Can-You/wiki)
 * [Team6]
 * [Team7]
 * [Team8]
