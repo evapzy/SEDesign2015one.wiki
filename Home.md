@@ -14,7 +14,7 @@
 * [Team3] [Home-Station](https://github.com/Rongqiao-Jiang/Home-Station/wiki)
 * [Team4] [马克图伯](https://github.com/SixOneNine/poki/wiki)
 * [Team5] [棱不棱](https://github.com/can-you/Can-You/wiki)
-* [Team6][网上医生](https://github.com/InternetDoctor/wsys)
+* [Team6] [网上医生](https://github.com/InternetDoctor/wsys)
 * [Team7]
 * [Team8]
 * [Team9]
