@@ -20,7 +20,7 @@
 * [Team9] [程序猿联盟](https://github.com/TwoOTwo/Road/wiki)
 * [Team10] [有你](https://github.com/zxluan/youni/wiki)
 * [Team11] [花样食谱](https://github.com/julysdm/huayangshipu/wiki)
-* [Team12] [iRun](https://github.com/31San/irun/wiki)
+* [Team12] [iRun](https://github.com/iruner/iRun/wiki)
 * [Team13]
 * [Team14]
 
