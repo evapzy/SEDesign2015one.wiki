@@ -7,7 +7,7 @@
 
 ## Calendar
 
-## Students' Projects
+## Teams
 
 * [Team1]
 * [Team2]
