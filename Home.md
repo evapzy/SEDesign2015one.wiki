@@ -24,11 +24,16 @@
 * [Team13]
 * [Team14]
 
-## Documents
+## Process
 
-* Process
-  * [XP Game](http://www.agilebelgium.be/xpgame/)
-  * [Scrum Primer](http://www.scrumprimer.org/)
+* [XP Game](http://www.agilebelgium.be/xpgame/)
+* [Scrum Primer](http://www.scrumprimer.org/)
+
+## Tools
+* Git and GitHub
+* waffle.io
+* Android
+* Slack
 
 ## Templates
 
